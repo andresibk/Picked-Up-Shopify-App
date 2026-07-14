@@ -1,0 +1,16 @@
+{
+  "name": "skydropx-tracking-sync",
+  "version": "1.0.0",
+  "description": "Custom Shopify app: syncs Skydropx 'picked_up' shipment events to Shopify order metafields.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@shopify/shopify-api": "^11.5.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}
